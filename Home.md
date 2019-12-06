@@ -19,7 +19,7 @@ int main()
 
 _*A deeper explanation can be found in the Window category of this wiki with some examples._
 
-## How to use it
+## How to
 1. Download the repository
 2. Extract the "Win32" folder
 3. Import it into your project
